@@ -1,4 +1,4 @@
-// Bouwt data.json uit de Airtable-base "Open lessen". Draait in de GitHub Action (Node 20+).
+// Bouwt data.json uit de Airtable-base "Open lessen". Draait in de GitHub Action (Node 24).
 // Nodig: omgevingsvariabele AIRTABLE_TOKEN (alleen-lezen, scope data.records:read op deze base).
 // In data.json komen alleen geplande, inschrijfbare lessen met vrije plaatsen die nog niet voorbij zijn.
 // Lesgevers, aantallen en inschrijvingen komen er niet in.
