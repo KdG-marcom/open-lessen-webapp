@@ -18,10 +18,10 @@
     wachtlijstWebhook: "", wachtlijstFormulier: "",
     klassen: { knop: "btn btn-primary", tabel: "table", tabelWrap: "table-responsive", veld: "form-control", groep: "form-group",
       rij: "row", kolomBreed: "col-sm-8", kolomSmal: "col-sm-4", kolomHelft: "col-sm-6", vink: "checkbox", kader: "well",
-      fout: "alert alert-danger", ok: "alert alert-success", link: "chevron-after", linkIcoon: "icon icon-chevron" },
+      fout: "alert alert-danger", ok: "alert alert-success",
+      dropdown: "dropdown", dropdownOpen: "open", dropdownKnop: "form-control text-left", menu: "dropdown-menu pre-scrollable", caret: "caret", link: "chevron-after", linkIcoon: "icon icon-chevron" },
     tekst: {
-      zoek: "Zoek", zoekPlaceholder: "Opleiding of les", campus: "Campus", alleCampussen: "Alle campussen",
-      opleiding: "Opleiding:", alleOpleidingen: "alle opleidingen", gekozen: "opleidingen gekozen", wis: "Wis filters",
+      zoek: "Zoek", zoekPlaceholder: "Opleiding of les", opleiding: "Opleiding", alleOpleidingen: "Alle opleidingen", gekozen: "opleidingen gekozen", wis: "Wis filters",
       les: "les", lessen: "lessen", wanneer: "Wanneer", lesKolom: "Les", waar: "Waar", inschrijven: "Schrijf je in",
       geenLessen: "Er zijn nu geen lessen gepland", geenResultaat: "Geen les gevonden die bij je past",
       wachtlijstTitel: "Zet je op de wachtlijst", wachtlijstOpen: "Past geen enkel moment? Zet je op de wachtlijst",
@@ -37,7 +37,7 @@
       nietGekoppeld: "Testversie: het formulier is nog niet met Airtable gekoppeld, er is niets verzonden."
     }
   };
-  var state = { q: "", opls: [], campus: "" };
+  var state = { q: "", opls: [] };
 
   function $(s, r) { return (r || root).querySelector(s); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -144,33 +144,53 @@
     var k = T.klassen, t = T.tekst, alle = lessen();
     if (!alle.length) { root.innerHTML = wachtlijst(t.geenLessen, []); return; }
     var opls = data.opleidingen.filter(function (o) { return alle.some(function (l) { return l.opl.indexOf(o.id) >= 0; }); }).sort(function (a, b) { return a.naam.localeCompare(b.naam, "nl"); });
-    var campussen = []; alle.forEach(function (l) { if (l.campus && campussen.indexOf(l.campus) < 0) campussen.push(l.campus); }); campussen.sort();
     root.innerHTML = '<form id="ol-filters" role="search"><div class="' + k.rij + '">' +
-      '<div class="' + k.groep + " " + k.kolomBreed + '"><label for="ol-q">' + esc(t.zoek) + '</label><input type="search" class="' + k.veld + '" id="ol-q" placeholder="' + esc(t.zoekPlaceholder) + '" autocomplete="off"></div>' +
-      '<div class="' + k.groep + " " + k.kolomSmal + '"><label for="ol-campus">' + esc(t.campus) + '</label><select class="' + k.veld + '" id="ol-campus"><option value="">' + esc(t.alleCampussen) + "</option>" + campussen.map(function (c) { return "<option>" + esc(c) + "</option>"; }).join("") + "</select></div></div>" +
-      '<div class="' + k.groep + '"><details id="ol-opl"><summary><strong>' + esc(t.opleiding) + '</strong> <span id="ol-opl-tekst"></span> ▾</summary><div class="' + k.kader + '"><div class="' + k.rij + '">' +
-      vinkjes(opls.map(function (o) { return { value: o.id, label: o.naam }; }), "ol-opl", true) + "</div></div></details></div></form>" +
+      '<div class="' + k.groep + " " + k.kolomHelft + '"><label for="ol-q">' + esc(t.zoek) + '</label><input type="search" class="' + k.veld + '" id="ol-q" placeholder="' + esc(t.zoekPlaceholder) + '" autocomplete="off"></div>' +
+      '<div class="' + k.groep + " " + k.kolomHelft + '"><label id="ol-opl-label" for="ol-opl-knop">' + esc(t.opleiding) + '</label><div class="' + k.dropdown + '" id="ol-opl">' +
+      '<button type="button" class="' + k.dropdownKnop + '" id="ol-opl-knop" aria-haspopup="true" aria-expanded="false"><span id="ol-opl-tekst"></span> <span class="' + k.caret + '"></span></button>' +
+      '<ul class="' + k.menu + '" aria-labelledby="ol-opl-label">' +
+      opls.map(function (o) { return '<li><a href="#" role="menuitemcheckbox" aria-checked="false" data-ol-opl="' + esc(o.id) + '"><input type="checkbox" tabindex="-1" aria-hidden="true"> ' + esc(o.naam) + "</a></li>"; }).join("") +
+      "</ul></div></div></div></form>" +
       '<div id="ol-resultaat" aria-live="polite"></div>';
     $("#ol-q").addEventListener("input", function (e) { state.q = e.target.value; renderResultaat(); });
-    $("#ol-campus").addEventListener("change", function (e) { state.campus = e.target.value; renderResultaat(); });
-    $("#ol-opl").addEventListener("change", function () { state.opls = [].map.call(root.querySelectorAll('input[name="ol-opl"]:checked'), function (i) { return i.value; }); renderResultaat(); });
+    $("#ol-opl-knop").addEventListener("click", function () { zetMenu(!menuOpen()); });
+    $("#ol-opl").addEventListener("click", function (e) {
+      var a = e.target.closest("[data-ol-opl]");
+      if (!a) return;
+      if (e.target.tagName !== "INPUT") e.preventDefault();
+      var id = a.getAttribute("data-ol-opl"), i = state.opls.indexOf(id);
+      if (i < 0) state.opls.push(id); else state.opls.splice(i, 1);
+      renderResultaat();
+    });
+    $("#ol-opl").addEventListener("keydown", function (e) { if (e.key === "Escape") { zetMenu(false); $("#ol-opl-knop").focus(); } });
     renderResultaat();
   }
+  function menuOpen() { var d = $("#ol-opl"); return !!d && (" " + d.className + " ").indexOf(" " + T.klassen.dropdownOpen + " ") >= 0; }
+  function zetMenu(open) {
+    var d = $("#ol-opl"); if (!d) return;
+    d.className = T.klassen.dropdown + (open ? " " + T.klassen.dropdownOpen : "");
+    $("#ol-opl-knop").setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  document.addEventListener("click", function (e) { var d = $("#ol-opl"); if (d && menuOpen() && !d.contains(e.target)) zetMenu(false); });
   function renderResultaat() {
     var t = T.tekst;
     $("#ol-opl-tekst").textContent = !state.opls.length ? t.alleOpleidingen : state.opls.length === 1 ? oplNaam(state.opls[0]) : state.opls.length + " " + t.gekozen;
+    [].forEach.call(root.querySelectorAll("[data-ol-opl]"), function (a) {
+      var aan = state.opls.indexOf(a.getAttribute("data-ol-opl")) >= 0;
+      a.setAttribute("aria-checked", aan ? "true" : "false"); a.querySelector("input").checked = aan;
+    });
     var q = norm(state.q).trim().split(/\s+/).filter(Boolean);
     var ls = lessen().filter(function (l) {
       var tekst = norm(l.vak + " " + oplNamen(l) + " " + l.locatie);
-      return (!state.opls.length || l.opl.some(function (o) { return state.opls.indexOf(o) >= 0; })) && (!state.campus || l.campus === state.campus) && q.every(function (w) { return tekst.indexOf(w) >= 0; });
+      return (!state.opls.length || l.opl.some(function (o) { return state.opls.indexOf(o) >= 0; })) && q.every(function (w) { return tekst.indexOf(w) >= 0; });
     });
-    var gefilterd = state.q || state.opls.length || state.campus;
+    var gefilterd = state.q || state.opls.length;
     var wisLink = '<a href="#" id="ol-wis">' + esc(t.wis) + "</a>";
     $("#ol-resultaat").innerHTML = ls.length
       ? "<p><strong>" + ls.length + " " + esc(ls.length === 1 ? t.les : t.lessen) + "</strong>" + (gefilterd ? " · " + wisLink : "") + "</p>" + perMaand(ls)
       : "<p>" + wisLink + "</p>" + wachtlijst(t.geenResultaat, state.opls.map(oplNaam));
     var wis = $("#ol-wis");
-    if (wis) wis.addEventListener("click", function (e) { e.preventDefault(); state = { q: "", opls: [], campus: "" }; renderOverzicht(); });
+    if (wis) wis.addEventListener("click", function (e) { e.preventDefault(); state = { q: "", opls: [] }; renderOverzicht(); });
   }
   function renderOpleiding(o) {
     var t = T.tekst, ls = lessen().filter(function (l) { return l.opl.indexOf(o.id) >= 0; });
@@ -180,7 +200,7 @@
   }
 
   function render() {
-    state = { q: "", opls: [], campus: "" };
+    state = { q: "", opls: [] };
     var p = pad(root.getAttribute("data-pagina") || location.pathname);
     var o = data.opleidingen.filter(function (x) { return pad(x.pad) === p; })[0];
     if (o && p !== pad(T.overzichtPad)) renderOpleiding(o); else renderOverzicht();

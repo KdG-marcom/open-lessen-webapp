@@ -16,6 +16,11 @@
     "kader": "well",
     "fout": "alert alert-danger",
     "ok": "alert alert-success",
+    "dropdown": "dropdown",
+    "dropdownOpen": "open",
+    "dropdownKnop": "form-control text-left",
+    "menu": "dropdown-menu pre-scrollable",
+    "caret": "caret",
     "link": "chevron-after",
     "linkIcoon": "icon icon-chevron"
   },

@@ -15,7 +15,7 @@ Embed-code (HTML-paragraaf in Drupal), dezelfde code op elke pagina:
 
 De widget herkent de pagina aan het adres:
 
-- `/opleidingen/infomomenten/volg-een-les`: overzicht van alle lessen met zoekveld, opleidingen (meerdere) en campus.
+- `/opleidingen/infomomenten/volg-een-les`: overzicht van alle lessen met zoekveld en keuzelijst voor opleidingen (meerdere).
 - adres van een opleiding (veld `webaddress` in tabel Opleidingen): alleen de lessen van die opleiding, zonder tabel.
 - geen lessen: wachtlijstformulier, met de opleiding van de pagina al aangeduid.
 
