@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T11:34:41.843Z",
+ "bijgewerkt": "2026-12-04T19:42:38.987Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -173,17 +173,6 @@
   }
  ],
  "lessen": [
-  {
-   "opl": [
-    "sociaal-werk"
-   ],
-   "vak": "Plastron copy",
-   "start": "2026-12-04T13:05:00.000Z",
-   "einde": "2026-12-04T13:45:00.000Z",
-   "locatie": "262",
-   "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recHuflOpcNzZMYGj&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20Plastron%20copy%20%C2%B7%2004%2F12%2F2026%2014%3A05%E2%80%9314%3A45"
-  },
   {
    "opl": [
     "human-resources-management"
