@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-24T14:14:17.000Z",
+ "bijgewerkt": "2026-12-04T11:34:41.843Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -62,14 +62,14 @@
    "pad": "/opleidingen/bachelor-en-graduaatsopleidingen/human-resources-management"
   },
   {
-   "id": "international-business-management",
-   "naam": "International Business Management",
-   "pad": "/en/international-business-management"
-  },
-  {
    "id": "internationaal-ondernemen",
    "naam": "Internationaal Ondernemen",
    "pad": "/internationaal-ondernemen"
+  },
+  {
+   "id": "international-business-management",
+   "naam": "International Business Management",
+   "pad": "/en/international-business-management"
   },
   {
    "id": "internet-of-things",
@@ -175,25 +175,322 @@
  "lessen": [
   {
    "opl": [
+    "sociaal-werk"
+   ],
+   "vak": "Plastron copy",
+   "start": "2026-12-04T13:05:00.000Z",
+   "einde": "2026-12-04T13:45:00.000Z",
+   "locatie": "262",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recHuflOpcNzZMYGj&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20Plastron%20copy%20%C2%B7%2004%2F12%2F2026%2014%3A05%E2%80%9314%3A45"
+  },
+  {
+   "opl": [
+    "human-resources-management"
+   ],
+   "vak": "Mens, maatschappij en werk",
+   "start": "2026-12-21T15:29:00.000Z",
+   "einde": "2026-12-21T16:30:00.000Z",
+   "locatie": "203",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recPL9vaqcDJSLfci&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Human%20Resources%20Management%20%C2%B7%20Mens%2C%20maatschappij%20en%20werk%20%C2%B7%2021%2F12%2F2026%2016%3A29%E2%80%9317%3A30"
+  },
+  {
+   "opl": [
+    "chemie"
+   ],
+   "vak": "Analyse in het chemielab",
+   "start": "2026-12-26T08:00:00.000Z",
+   "einde": "2026-12-26T10:00:00.000Z",
+   "locatie": "221",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recyGiEhcjQcNncCp&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Chemie%20%C2%B7%20Analyse%20in%20het%20chemielab%20%C2%B7%2026%2F12%2F2026%2009%3A00%E2%80%9311%3A00"
+  },
+  {
+   "opl": [
+    "chemie"
+   ],
+   "vak": "Chemische labovaardigheden",
+   "start": "2026-12-27T15:33:00.000Z",
+   "einde": "2026-12-27T17:33:00.000Z",
+   "locatie": "342",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec44CFpbOdNv9Scp&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Chemie%20%C2%B7%20Chemische%20labovaardigheden%20%C2%B7%2027%2F12%2F2026%2016%3A33%E2%80%9318%3A33"
+  },
+  {
+   "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Bouw je eerste app in Python",
+   "start": "2027-01-01T09:00:00.000Z",
+   "einde": "2027-01-01T11:00:00.000Z",
+   "locatie": "112",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recQqK10mIFZ7Arir&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Bouw%20je%20eerste%20app%20in%20Python%20%C2%B7%2001%2F01%2F2027%2010%3A00%E2%80%9312%3A00"
+  },
+  {
+   "opl": [
+    "verpleegkunde"
+   ],
+   "vak": "Reanimeren: leer levens redden",
+   "start": "2027-01-02T12:00:00.000Z",
+   "einde": "2027-01-02T14:00:00.000Z",
+   "locatie": "411",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec8x3cxdclrNLmS6&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Verpleegkunde%20%C2%B7%20Reanimeren%3A%20leer%20levens%20redden%20%C2%B7%2002%2F01%2F2027%2013%3A00%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Social media campagne van A tot Z",
+   "start": "2027-01-07T08:30:00.000Z",
+   "einde": "2027-01-07T10:00:00.000Z",
+   "locatie": "254",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recfL3GKDNXelDF6j&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Social%20media%20campagne%20van%20A%20tot%20Z%20%C2%B7%2007%2F01%2F2027%2009%3A30%E2%80%9311%3A00"
+  },
+  {
+   "opl": [
+    "beeldende-kunsten"
+   ],
+   "vak": "Tekenen naar levend model",
+   "start": "2027-01-08T13:00:00.000Z",
+   "einde": "2027-01-08T15:30:00.000Z",
+   "locatie": "133",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recAXdMd9AtoWzRQS&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Beeldende%20Kunsten%20%C2%B7%20Tekenen%20naar%20levend%20model%20%C2%B7%2008%2F01%2F2027%2014%3A00%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
+    "leraar-secundair-onderwijs"
+   ],
+   "vak": "Sta voor de klas: proefles",
+   "start": "2027-01-10T09:00:00.000Z",
+   "einde": "2027-01-10T11:00:00.000Z",
+   "locatie": "238",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recYUQ1AkVERmGB9u&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Leraar%20Secundair%20Onderwijs%20%C2%B7%20Sta%20voor%20de%20klas%3A%20proefles%20%C2%B7%2010%2F01%2F2027%2010%3A00%E2%80%9312%3A00"
+  },
+  {
+   "opl": [
+    "internet-of-things"
+   ],
+   "vak": "Bouw een slimme sensor",
+   "start": "2027-01-16T08:00:00.000Z",
+   "einde": "2027-01-16T10:00:00.000Z",
+   "locatie": "271",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recM6cIsTvNl4YVrQ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internet%20of%20Things%20%C2%B7%20Bouw%20een%20slimme%20sensor%20%C2%B7%2016%2F01%2F2027%2009%3A00%E2%80%9311%3A00"
+  },
+  {
+   "opl": [
     "orthopedagogie"
    ],
-   "vak": "Begeleiden van jongeren met een beperking",
-   "start": "2027-03-25T12:00:00.000Z",
-   "einde": "2027-03-25T13:00:00.000Z",
-   "locatie": "Campus Zuid",
-   "campus": "Campus Zuid",
-   "url": "https://www.kdg.be/opleidingen/infomomenten/volg-een-les"
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-01-16T14:00:00.000Z",
+   "einde": "2027-01-16T15:30:00.000Z",
+   "locatie": "178",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recqB8cw1rUXUfiOB&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2016%2F01%2F2027%2015%3A00%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "Een bevalling stap voor stap",
+   "start": "2027-01-18T12:30:00.000Z",
+   "einde": "2027-01-18T14:30:00.000Z",
+   "locatie": "144",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recNqeBNcgtfQ7akG&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20Een%20bevalling%20stap%20voor%20stap%20%C2%B7%2018%2F01%2F2027%2013%3A30%E2%80%9315%3A30"
+  },
+  {
+   "opl": [
+    "autotechnologie"
+   ],
+   "vak": "Sleutelen aan een motor",
+   "start": "2027-01-22T09:00:00.000Z",
+   "einde": "2027-01-22T12:00:00.000Z",
+   "locatie": "187",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rech4MDnxsrUPHrrn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Autotechnologie%20%C2%B7%20Sleutelen%20aan%20een%20motor%20%C2%B7%2022%2F01%2F2027%2010%3A00%E2%80%9313%3A00"
+  },
+  {
+   "opl": [
+    "sociaal-werk"
+   ],
+   "vak": "Rollenspel: een hulpverleningsgesprek",
+   "start": "2027-01-23T13:00:00.000Z",
+   "einde": "2027-01-23T15:00:00.000Z",
+   "locatie": "305",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec6k94NaSSrrKNp3&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20Rollenspel%3A%20een%20hulpverleningsgesprek%20%C2%B7%2023%2F01%2F2027%2014%3A00%E2%80%9316%3A00"
+  },
+  {
+   "opl": [
+    "event-project-management"
+   ],
+   "vak": "Plan een festival van nul",
+   "start": "2027-01-24T10:00:00.000Z",
+   "einde": "2027-01-24T11:30:00.000Z",
+   "locatie": "368",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recybRZ5CHIoGnUKK&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Plan%20een%20festival%20van%20nul%20%C2%B7%2024%2F01%2F2027%2011%3A00%E2%80%9312%3A30"
+  },
+  {
+   "opl": [
+    "pedagogie-van-het-jonge-kind"
+   ],
+   "vak": "Spelend leren bij peuters",
+   "start": "2027-01-28T08:00:00.000Z",
+   "einde": "2027-01-28T09:30:00.000Z",
+   "locatie": "358",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recOr3kJKhXmg6DNi&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Pedagogie%20van%20het%20Jonge%20Kind%20%C2%B7%20Spelend%20leren%20bij%20peuters%20%C2%B7%2028%2F01%2F2027%2009%3A00%E2%80%9310%3A30"
+  },
+  {
+   "opl": [
+    "fotografie"
+   ],
+   "vak": "Portretfotografie met studiolicht",
+   "start": "2027-01-30T12:00:00.000Z",
+   "einde": "2027-01-30T14:00:00.000Z",
+   "locatie": "118",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recKaOZ6RQmsgjQuU&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Fotografie%20%C2%B7%20Portretfotografie%20met%20studiolicht%20%C2%B7%2030%2F01%2F2027%2013%3A00%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "biomedische-laboratoriumtechnologie"
+   ],
+   "vak": "DNA isoleren in het lab",
+   "start": "2027-02-01T13:00:00.000Z",
+   "einde": "2027-02-01T15:00:00.000Z",
+   "locatie": "108",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec17G7Ydf73B3oD8&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Biomedische%20Laboratoriumtechnologie%20%C2%B7%20DNA%20isoleren%20in%20het%20lab%20%C2%B7%2001%2F02%2F2027%2014%3A00%E2%80%9316%3A00"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Een balans lezen en begrijpen",
+   "start": "2027-02-05T09:00:00.000Z",
+   "einde": "2027-02-05T11:00:00.000Z",
+   "locatie": "297",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recT1nQ2VqaAcVkm4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Een%20balans%20lezen%20en%20begrijpen%20%C2%B7%2005%2F02%2F2027%2010%3A00%E2%80%9312%3A00"
+  },
+  {
+   "opl": [
+    "leraar-lager-onderwijs"
+   ],
+   "vak": "Geef zelf een mini-les",
+   "start": "2027-02-06T12:30:00.000Z",
+   "einde": "2027-02-06T14:00:00.000Z",
+   "locatie": "441",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recqDe0ah61TpCy1Q&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Leraar%20Lager%20Onderwijs%20%C2%B7%20Geef%20zelf%20een%20mini-les%20%C2%B7%2006%2F02%2F2027%2013%3A30%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "multimedia-en-creatieve-technologie"
+   ],
+   "vak": "Maak een 3D-game level",
+   "start": "2027-02-08T08:30:00.000Z",
+   "einde": "2027-02-08T10:30:00.000Z",
+   "locatie": "152",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recqT9iqSYd1O5sLb&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Multimedia%20en%20Creatieve%20Technologie%20%C2%B7%20Maak%20een%203D-game%20level%20%C2%B7%2008%2F02%2F2027%2009%3A30%E2%80%9311%3A30"
+  },
+  {
+   "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Cybersecurity: hack mee (ethisch)",
+   "start": "2027-02-12T13:00:00.000Z",
+   "einde": "2027-02-12T15:00:00.000Z",
+   "locatie": "143",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recmyv6PcoKPfY0Hg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Cybersecurity%3A%20hack%20mee%20%28ethisch%29%20%C2%B7%2012%2F02%2F2027%2014%3A00%E2%80%9316%3A00"
+  },
+  {
+   "opl": [
+    "verpleegkunde"
+   ],
+   "vak": "Wondzorg in de praktijk",
+   "start": "2027-02-14T09:00:00.000Z",
+   "einde": "2027-02-14T11:00:00.000Z",
+   "locatie": "429",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recSpb3hdSC8iKUS2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Verpleegkunde%20%C2%B7%20Wondzorg%20in%20de%20praktijk%20%C2%B7%2014%2F02%2F2027%2010%3A00%E2%80%9312%3A00"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Gedrag begrijpen en ondersteunen",
+   "start": "2027-02-16T12:00:00.000Z",
+   "einde": "2027-02-16T13:30:00.000Z",
+   "locatie": "127",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec5VNopn7eUS6Rgf&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Gedrag%20begrijpen%20en%20ondersteunen%20%C2%B7%2016%2F02%2F2027%2013%3A00%E2%80%9314%3A30"
+  },
+  {
+   "opl": [
+    "beeldende-kunsten"
+   ],
+   "vak": "Experimenteer met schildertechnieken",
+   "start": "2027-02-21T12:00:00.000Z",
+   "einde": "2027-02-21T14:30:00.000Z",
+   "locatie": "309",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reckaF794CK3pxJr2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Beeldende%20Kunsten%20%C2%B7%20Experimenteer%20met%20schildertechnieken%20%C2%B7%2021%2F02%2F2027%2013%3A00%E2%80%9315%3A30"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Merkstrategie: bouw een merk",
+   "start": "2027-02-22T13:00:00.000Z",
+   "einde": "2027-02-22T15:00:00.000Z",
+   "locatie": "175",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEEtOuFdsJiorb4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Merkstrategie%3A%20bouw%20een%20merk%20%C2%B7%2022%2F02%2F2027%2014%3A00%E2%80%9316%3A00"
   },
   {
    "opl": [
     "leraar-kleuteronderwijs"
    ],
-   "vak": "Leren door spel",
-   "start": "2027-03-26T09:00:00.000Z",
-   "einde": "2027-03-26T11:00:00.000Z",
-   "locatie": "Campus Zuid",
-   "campus": "Campus Zuid",
-   "url": "https://www.kdg.be/opleidingen/infomomenten/volg-een-les"
+   "vak": "Kringmoment met kleuters",
+   "start": "2027-02-26T09:00:00.000Z",
+   "einde": "2027-02-26T11:00:00.000Z",
+   "locatie": "287",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recCtMvdy2aEdTVfr&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Leraar%20Kleuteronderwijs%20%C2%B7%20Kringmoment%20met%20kleuters%20%C2%B7%2026%2F02%2F2027%2010%3A00%E2%80%9312%3A00"
+  },
+  {
+   "opl": [
+    "event-project-management"
+   ],
+   "vak": "Projectmanagement met Scrum",
+   "start": "2027-02-28T08:30:00.000Z",
+   "einde": "2027-02-28T10:00:00.000Z",
+   "locatie": "336",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recLUkjRFL9rVKbJZ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Projectmanagement%20met%20Scrum%20%C2%B7%2028%2F02%2F2027%2009%3A30%E2%80%9311%3A00"
+  },
+  {
+   "opl": [
+    "internet-of-things"
+   ],
+   "vak": "Van Arduino tot smart home",
+   "start": "2027-02-28T12:30:00.000Z",
+   "einde": "2027-02-28T14:00:00.000Z",
+   "locatie": "315",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recXT8WSLlEPPOfbI&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internet%20of%20Things%20%C2%B7%20Van%20Arduino%20tot%20smart%20home%20%C2%B7%2028%2F02%2F2027%2013%3A30%E2%80%9315%3A00"
   }
  ]
 }
