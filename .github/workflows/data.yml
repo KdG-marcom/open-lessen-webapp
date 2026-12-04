@@ -19,7 +19,7 @@ jobs:
           node-version: 24
       - run: node build-data.js
         env:
-          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_OPEN_LESSEN }}
       - name: Commit data.json als die veranderd is
         run: |
           if [ -n "$(git status --porcelain data.json)" ]; then
