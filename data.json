@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T19:42:38.987Z",
+ "bijgewerkt": "2026-12-08T14:20:48.458Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -173,6 +173,50 @@
   }
  ],
  "lessen": [
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Sociale Psychologie",
+   "start": "2026-12-10T12:45:00.000Z",
+   "einde": "2026-12-10T14:45:00.000Z",
+   "locatie": "Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recOeV3lTh0K2EGTs&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Sociale%20Psychologie%20%C2%B7%2010%2F12%2F2026%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "multimedia-en-creatieve-technologie"
+   ],
+   "vak": "Open lessen voor dummies",
+   "start": "2026-12-10T13:15:00.000Z",
+   "einde": "2026-12-10T14:00:00.000Z",
+   "locatie": "A.03",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec3m949vkszlOnO9&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Multimedia%20en%20Creatieve%20Technologie%20%C2%B7%20Open%20lessen%20voor%20dummies%20%C2%B7%2010%2F12%2F2026%2014%3A15%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Airtable voor dummies",
+   "start": "2026-12-10T14:00:00.000Z",
+   "einde": "2026-12-10T14:30:00.000Z",
+   "locatie": "502",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recT3zrzuMe97tEW3&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Airtable%20voor%20dummies%20%C2%B7%2010%2F12%2F2026%2015%3A00%E2%80%9315%3A30"
+  },
+  {
+   "opl": [
+    "beeldende-kunsten"
+   ],
+   "vak": "Testnotificaties",
+   "start": "2026-12-16T13:00:00.000Z",
+   "einde": "2026-12-16T14:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=receZLIptGAv3Giyu&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Beeldende%20Kunsten%20%C2%B7%20Testnotificaties%20%C2%B7%2016%2F12%2F2026%2014%3A00%E2%80%9315%3A00"
+  },
   {
    "opl": [
     "human-resources-management"
