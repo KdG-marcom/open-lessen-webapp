@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10T22:35:08.225Z",
+ "bijgewerkt": "2026-12-14T17:21:20.307Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -175,17 +175,6 @@
  "lessen": [
   {
    "opl": [
-    "accountancyfiscaliteit"
-   ],
-   "vak": "Test Yentl 1",
-   "start": "2026-12-14T10:00:00.000Z",
-   "einde": "2026-12-14T11:00:00.000Z",
-   "locatie": "GR503",
-   "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2If02UVKjY9J8t&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Test%20Yentl%201%20%C2%B7%2014%2F12%2F2026%2011%3A00%E2%80%9312%3A00"
-  },
-  {
-   "opl": [
     "marketing"
    ],
    "vak": "Yentl test 2",
@@ -205,6 +194,270 @@
    "locatie": "Y.03.50",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=receIAhdJ79dD3Zxd&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Yentl%20test%203%20%C2%B7%2016%2F12%2F2026%2016%3A13%E2%80%9317%3A00"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Bedrijfseconomie",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recmauheW13mj5KDj&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bedrijfseconomie%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Internationaal Ondernemen",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recv9RCZWtmOgo31b&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Schadeverzekeringen Vastgoedverzekeringen",
+   "start": "2027-02-24T14:00:00.000Z",
+   "einde": "2027-02-24T17:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2TQDWafIzUQLlp&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Schadeverzekeringen%20Vastgoedverzekeringen%20%C2%B7%2024%2F02%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Luchtvervoer en pharmalogistiek",
+   "start": "2027-02-25T12:45:00.000Z",
+   "einde": "2027-02-25T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recp93SbN6MjCkbEZ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Luchtvervoer%20en%20pharmalogistiek%20%C2%B7%2025%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Inleiding tot het recht ",
+   "start": "2027-03-01T13:45:00.000Z",
+   "einde": "2027-03-01T16:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recm2meEDy9J6A962&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Inleiding%20tot%20het%20recht%20%20%C2%B7%2001%2F03%2F2027%2014%3A45%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Internationaal Ondernemen",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec0QwvLNOyv4yrRg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Bedrijfseconomie ",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recA7ntXK5IBWYN7b&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bedrijfseconomie%20%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Schadeverzekeringen Vastgoedverzekeringen",
+   "start": "2027-03-03T14:00:00.000Z",
+   "einde": "2027-03-03T17:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recbFNFiQ5olouO3W&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Schadeverzekeringen%20Vastgoedverzekeringen%20%C2%B7%2003%2F03%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Luchtvervoer en pharmalogistiek",
+   "start": "2027-03-04T12:45:00.000Z",
+   "einde": "2027-03-04T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recQO2H2V2UGR0tYy&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Luchtvervoer%20en%20pharmalogistiek%20%C2%B7%2004%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Maritiem transport en havens",
+   "start": "2027-03-05T09:45:00.000Z",
+   "einde": "2027-03-05T11:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reciSHP49RCfHjQHL&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Maritiem%20transport%20en%20havens%20%C2%B7%2005%2F03%2F2027%2010%3A45%E2%80%9312%3A45"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Kredieten ",
+   "start": "2027-03-05T14:15:00.000Z",
+   "einde": "2027-03-05T16:15:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reca6w4dwUoiDMkR2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Kredieten%20%20%C2%B7%2005%2F03%2F2027%2015%3A15%E2%80%9317%3A15"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Internationaal Ondernemen",
+   "start": "2027-03-10T12:45:00.000Z",
+   "einde": "2027-03-10T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reci4lvIIAUwJyAhV&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2010%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Internationaal Ondernemen",
+   "start": "2027-03-17T12:45:00.000Z",
+   "einde": "2027-03-17T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZah7BQpT5ZfySw&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Maritiem transport en havens",
+   "start": "2027-03-19T09:45:00.000Z",
+   "einde": "2027-03-19T11:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reci3sbv9lY34jKJ6&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Maritiem%20transport%20en%20havens%20%C2%B7%2019%2F03%2F2027%2010%3A45%E2%80%9312%3A45"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Logistiek in crisiscontext",
+   "start": "2027-03-19T15:00:00.000Z",
+   "einde": "2027-03-19T17:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reckNMxhvogYa5Fpf&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2019%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Internationaal Ondernemen",
+   "start": "2027-03-24T12:45:00.000Z",
+   "einde": "2027-03-24T14:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recW1VSNCg3SzFoYc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2024%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Financieel management",
+   "start": "2027-04-21T13:15:00.000Z",
+   "einde": "2027-04-21T15:15:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1X9yJp2hDZ9rBn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Financieel%20management%20%C2%B7%2021%2F04%2F2027%2015%3A15%E2%80%9317%3A15"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Transportgeografie en strategische locaties",
+   "start": "2027-04-22T14:00:00.000Z",
+   "einde": "2027-04-22T16:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recxS3Xg0LdriXZCd&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Transportgeografie%20en%20strategische%20locaties%20%C2%B7%2022%2F04%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Bank en Beurs ",
+   "start": "2027-04-28T11:30:00.000Z",
+   "einde": "2027-04-28T13:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recyOtfnQGSxPQGoH&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bank%20en%20Beurs%20%20%C2%B7%2028%2F04%2F2027%2013%3A30%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Schadeverzekeringen Vastgoedverzekeringen",
+   "start": "2027-04-28T13:00:00.000Z",
+   "einde": "2027-04-28T16:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rechoCbxVUAqsKrka&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Schadeverzekeringen%20Vastgoedverzekeringen%20%C2%B7%2028%2F04%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Logistiek in crisiscontext",
+   "start": "2027-04-29T11:45:00.000Z",
+   "einde": "2027-04-29T13:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFlSFG1Pbroo1CE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2029%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "financin-en-verzekeringen"
+   ],
+   "vak": "Bank en Beurs ",
+   "start": "2027-05-05T11:30:00.000Z",
+   "einde": "2027-05-05T13:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reclCnAqwTR3z5mbN&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bank%20en%20Beurs%20%20%C2%B7%2005%2F05%2F2027%2013%3A30%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "internationaal-ondernemen"
+   ],
+   "vak": "Financieel management",
+   "start": "2027-05-12T13:15:00.000Z",
+   "einde": "2027-05-12T13:15:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recx6r9E78gvNbYSN&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Financieel%20management%20%C2%B7%2012%2F05%2F2027%2015%3A15%E2%80%9315%3A15"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Transportgeografie en strategische locaties",
+   "start": "2027-05-13T14:00:00.000Z",
+   "einde": "2027-05-13T16:00:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recECUdZhxinbB5I3&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Transportgeografie%20en%20strategische%20locaties%20%C2%B7%2013%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
   }
  ]
 }
