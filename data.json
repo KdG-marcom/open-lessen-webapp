@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T17:21:20.307Z",
+ "bijgewerkt": "2026-12-15T13:53:27.216Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -197,6 +197,72 @@
   },
   {
    "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Inleiding tot het recht KMO",
+   "start": "2027-02-17T12:45:00.000Z",
+   "einde": "2027-02-17T14:45:00.000Z",
+   "locatie": "GR-001",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recSkNsyhAS8FpZpR&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Inleiding%20tot%20het%20recht%20KMO%20%C2%B7%2017%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Duurzaam Ondernemen",
+   "start": "2027-02-17T15:00:00.000Z",
+   "einde": "2027-02-17T17:00:00.000Z",
+   "locatie": "GR-312",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recC61QrgK5chMLTy&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Duurzaam%20Ondernemen%20%C2%B7%2017%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Business Metrics",
+   "start": "2027-02-22T11:45:00.000Z",
+   "einde": "2027-02-22T13:45:00.000Z",
+   "locatie": "GR-001",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recUYdIT0ZrZc3txX&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Business%20Metrics%20%C2%B7%2022%2F02%2F2027%2012%3A45%E2%80%9314%3A45"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing ",
+   "start": "2027-02-22T14:45:00.000Z",
+   "einde": "2027-02-22T16:45:00.000Z",
+   "locatie": "GR316",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recOueUwI96ChnSRv&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2022%2F02%2F2027%2015%3A45%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Inleiding tot het recht KMO",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "GR-001",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZZ5pYncGfgLvYI&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Inleiding%20tot%20het%20recht%20KMO%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Vennootschaps- en verenigingsrecht",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "GR 113",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reccsVhlcwgOtn7Ki&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "financin-en-verzekeringen"
    ],
    "vak": "Bedrijfseconomie",
@@ -219,6 +285,17 @@
   },
   {
    "opl": [
+    "marketing"
+   ],
+   "vak": "Copy & content",
+   "start": "2027-02-24T13:15:00.000Z",
+   "einde": "2027-02-24T15:15:00.000Z",
+   "locatie": "GR106",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recXC7sHK99tG6dzg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Copy%20%26%20content%20%C2%B7%2024%2F02%2F2027%2014%3A15%E2%80%9316%3A15"
+  },
+  {
+   "opl": [
     "financin-en-verzekeringen"
    ],
    "vak": "Schadeverzekeringen Vastgoedverzekeringen",
@@ -227,6 +304,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2TQDWafIzUQLlp&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Schadeverzekeringen%20Vastgoedverzekeringen%20%C2%B7%2024%2F02%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Personenbelasting",
+   "start": "2027-02-24T15:00:00.000Z",
+   "einde": "2027-02-24T17:00:00.000Z",
+   "locatie": "GR 403",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recORuV5baBzsr9QU&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%C2%B7%2024%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -274,6 +362,17 @@
   },
   {
    "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Vennootschaps- en verenigingsrecht",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "GR 113",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recv28BozUT6vtE7M&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "financin-en-verzekeringen"
    ],
    "vak": "Schadeverzekeringen Vastgoedverzekeringen",
@@ -318,6 +417,28 @@
   },
   {
    "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing ",
+   "start": "2027-03-08T13:45:00.000Z",
+   "einde": "2027-03-08T16:45:00.000Z",
+   "locatie": "GR316",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEPlhSixv2hPEWe&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2008%2F03%2F2027%2014%3A45%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Strategisch management KMO",
+   "start": "2027-03-10T09:45:00.000Z",
+   "einde": "2027-03-10T11:45:00.000Z",
+   "locatie": "GR-403",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEZ1LPMavsc1uJL&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Strategisch%20management%20KMO%20%C2%B7%2010%2F03%2F2027%2010%3A45%E2%80%9312%3A45"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Internationaal Ondernemen",
@@ -329,6 +450,17 @@
   },
   {
    "opl": [
+    "marketing"
+   ],
+   "vak": "Copy & content",
+   "start": "2027-03-10T13:15:00.000Z",
+   "einde": "2027-03-10T15:15:00.000Z",
+   "locatie": "GR106",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recPnI91mp71R89fn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Copy%20%26%20content%20%C2%B7%2010%2F03%2F2027%2014%3A15%E2%80%9316%3A15"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Internationaal Ondernemen",
@@ -337,6 +469,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZah7BQpT5ZfySw&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Copy & content",
+   "start": "2027-03-17T13:15:00.000Z",
+   "einde": "2027-03-17T15:15:00.000Z",
+   "locatie": "GR106",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2x11e4mojMwlhg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Copy%20%26%20content%20%C2%B7%2017%2F03%2F2027%2014%3A15%E2%80%9316%3A15"
   },
   {
    "opl": [
@@ -362,6 +505,17 @@
   },
   {
    "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Inleiding tot het recht KMO",
+   "start": "2027-03-24T12:45:00.000Z",
+   "einde": "2027-03-24T14:45:00.000Z",
+   "locatie": "GR-514",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec7xhKU1MadE5NFK&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Inleiding%20tot%20het%20recht%20KMO%20%C2%B7%2024%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Internationaal Ondernemen",
@@ -370,6 +524,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recW1VSNCg3SzFoYc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2024%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing ",
+   "start": "2027-04-21T11:30:00.000Z",
+   "einde": "2027-04-21T14:30:00.000Z",
+   "locatie": "GR103",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recwbfMmy4eRRNEOG&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2021%2F04%2F2027%2013%3A30%E2%80%9316%3A30"
   },
   {
    "opl": [
@@ -395,6 +560,17 @@
   },
   {
    "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing",
+   "start": "2027-04-28T11:30:00.000Z",
+   "einde": "2027-04-28T14:30:00.000Z",
+   "locatie": "GR103",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2JqFWcjuTcjKVP&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%C2%B7%2028%2F04%2F2027%2013%3A30%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
     "financin-en-verzekeringen"
    ],
    "vak": "Bank en Beurs ",
@@ -417,14 +593,25 @@
   },
   {
    "opl": [
-    "supply-chain-management"
+    "kmomanagement"
    ],
-   "vak": "Logistiek in crisiscontext",
-   "start": "2027-04-29T11:45:00.000Z",
-   "einde": "2027-04-29T13:45:00.000Z",
-   "locatie": "",
+   "vak": "Business Metrics",
+   "start": "2027-05-03T10:45:00.000Z",
+   "einde": "2027-05-03T12:45:00.000Z",
+   "locatie": "GR-001",
    "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFlSFG1Pbroo1CE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2029%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recL7J5HznF3qN7ZC&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Business%20Metrics%20%C2%B7%2003%2F05%2F2027%2012%3A45%E2%80%9314%3A45"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Flow Marketing ",
+   "start": "2027-05-05T11:30:00.000Z",
+   "einde": "2027-05-05T14:30:00.000Z",
+   "locatie": "GR103",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recdmSEHLacJrnKtO&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20Marketing%20%20%C2%B7%2005%2F05%2F2027%2013%3A30%E2%80%9316%3A30"
   },
   {
    "opl": [
@@ -439,6 +626,17 @@
   },
   {
    "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing ",
+   "start": "2027-05-12T11:30:00.000Z",
+   "einde": "2027-05-12T14:30:00.000Z",
+   "locatie": "GR103",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reckpWxjPMIEXK6dF&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2012%2F05%2F2027%2013%3A30%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Financieel management",
@@ -450,6 +648,17 @@
   },
   {
    "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Duurzaam Ondernemen",
+   "start": "2027-05-12T14:00:00.000Z",
+   "einde": "2027-05-12T16:00:00.000Z",
+   "locatie": "GR-312",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recRwHjTyh0DD2b1t&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Duurzaam%20Ondernemen%20%C2%B7%2012%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "supply-chain-management"
    ],
    "vak": "Transportgeografie en strategische locaties",
@@ -458,6 +667,39 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recECUdZhxinbB5I3&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Transportgeografie%20en%20strategische%20locaties%20%C2%B7%2013%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "kmomanagement"
+   ],
+   "vak": "Duurzaam ondernemen",
+   "start": "2027-05-18T11:45:00.000Z",
+   "einde": "2027-05-18T13:45:00.000Z",
+   "locatie": "GR-514",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec208jUrkHmh3RpM&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Duurzaam%20ondernemen%20%C2%B7%2018%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "marketing"
+   ],
+   "vak": "Flow marketing ",
+   "start": "2027-05-19T11:30:00.000Z",
+   "einde": "2027-05-19T14:30:00.000Z",
+   "locatie": "GR103",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1ez23IlF7lFcok&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2019%2F05%2F2027%2013%3A30%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
+    "supply-chain-management"
+   ],
+   "vak": "Logistiek in crisiscontext",
+   "start": "2027-05-20T11:45:00.000Z",
+   "einde": "2027-05-20T13:45:00.000Z",
+   "locatie": "",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFlSFG1Pbroo1CE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2020%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
   }
  ]
 }
