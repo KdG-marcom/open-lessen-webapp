@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T13:53:27.216Z",
+ "bijgewerkt": "2026-12-16T06:58:05.755Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -173,17 +173,6 @@
   }
  ],
  "lessen": [
-  {
-   "opl": [
-    "marketing"
-   ],
-   "vak": "Yentl test 2",
-   "start": "2026-12-15T15:12:00.000Z",
-   "einde": "2026-12-15T16:00:00.000Z",
-   "locatie": "",
-   "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recTQ9cCUmFC5oCOJ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Yentl%20test%202%20%C2%B7%2015%2F12%2F2026%2016%3A12%E2%80%9317%3A00"
-  },
   {
    "opl": [
     "orthopedagogie"
@@ -461,6 +450,28 @@
   },
   {
    "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Personenbelasting ",
+   "start": "2027-03-10T15:00:00.000Z",
+   "einde": "2027-03-10T17:00:00.000Z",
+   "locatie": "GR 403",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recWWxggUXkXu3K5Y&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%20%C2%B7%2010%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Vennootschaps- en verenigingsrecht",
+   "start": "2027-03-17T12:45:00.000Z",
+   "einde": "2027-03-17T14:45:00.000Z",
+   "locatie": "GR 113",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recCL0pjo6e9nF1CX&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Internationaal Ondernemen",
@@ -549,6 +560,17 @@
   },
   {
    "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Personenbelasting",
+   "start": "2027-04-21T14:00:00.000Z",
+   "einde": "2027-04-21T16:00:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec4CXuqgkyVw1Q3j&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%C2%B7%2021%2F04%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "supply-chain-management"
    ],
    "vak": "Transportgeografie en strategische locaties",
@@ -582,6 +604,17 @@
   },
   {
    "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Vennootschaps- en verenigingsrecht",
+   "start": "2027-04-28T11:45:00.000Z",
+   "einde": "2027-04-28T13:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recthwkWSty2FTFBv&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "financin-en-verzekeringen"
    ],
    "vak": "Schadeverzekeringen Vastgoedverzekeringen",
@@ -590,6 +623,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rechoCbxVUAqsKrka&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Schadeverzekeringen%20Vastgoedverzekeringen%20%C2%B7%2028%2F04%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Personenbelasting ",
+   "start": "2027-04-28T14:00:00.000Z",
+   "einde": "2027-04-28T16:00:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recJ3HTROdXH4tFOU&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%20%C2%B7%2028%2F04%2F2027%2016%3A00%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -659,6 +703,17 @@
   },
   {
    "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Personenbelasting",
+   "start": "2027-05-12T14:00:00.000Z",
+   "einde": "2027-05-12T16:00:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reclvERRfs7cAa1lD&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%C2%B7%2012%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "supply-chain-management"
    ],
    "vak": "Transportgeografie en strategische locaties",
@@ -689,6 +744,17 @@
    "locatie": "GR103",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1ez23IlF7lFcok&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2019%2F05%2F2027%2013%3A30%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
+    "accountancyfiscaliteit"
+   ],
+   "vak": "Vennootschaps- en verenigingsrecht",
+   "start": "2027-05-19T11:45:00.000Z",
+   "einde": "2027-05-19T13:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recyHmE0NZSvVTMbi&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2019%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
