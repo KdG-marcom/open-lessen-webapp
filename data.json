@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T06:58:05.755Z",
+ "bijgewerkt": "2026-12-16T17:56:59.316Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -175,17 +175,6 @@
  "lessen": [
   {
    "opl": [
-    "orthopedagogie"
-   ],
-   "vak": "Yentl test 3",
-   "start": "2026-12-16T15:13:00.000Z",
-   "einde": "2026-12-16T16:00:00.000Z",
-   "locatie": "Y.03.50",
-   "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=receIAhdJ79dD3Zxd&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Yentl%20test%203%20%C2%B7%2016%2F12%2F2026%2016%3A13%E2%80%9317%3A00"
-  },
-  {
-   "opl": [
     "kmomanagement"
    ],
    "vak": "Inleiding tot het recht KMO",
@@ -227,6 +216,50 @@
    "locatie": "GR316",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recOueUwI96ChnSRv&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Flow%20marketing%20%20%C2%B7%2022%2F02%2F2027%2015%3A45%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Strafrecht",
+   "start": "2027-02-23T13:15:00.000Z",
+   "einde": "2027-02-23T14:30:00.000Z",
+   "locatie": "GR514",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recNdBGIjyn51v31L&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Strafrecht%20%C2%B7%2023%2F02%2F2027%2014%3A15%E2%80%9315%3A30"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Verbintenissenrecht",
+   "start": "2027-02-23T14:45:00.000Z",
+   "einde": "2027-02-23T16:15:00.000Z",
+   "locatie": "GR409",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recJUj0N7TnrbCufx&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Verbintenissenrecht%20%C2%B7%2023%2F02%2F2027%2015%3A45%E2%80%9317%3A15"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Bedrijfseconomie REP",
+   "start": "2027-02-23T15:00:00.000Z",
+   "einde": "2027-02-23T17:00:00.000Z",
+   "locatie": "GR307",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recAjCr9fleISWBsy&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Bedrijfseconomie%20REP%20%C2%B7%2023%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "applied-computer-science"
+   ],
+   "vak": "Programming Patterns",
+   "start": "2027-02-24T11:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "GR -100 (K)",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recoj9huUfIxUyid9&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Programming%20Patterns%20%C2%B7%2024%2F02%2F2027%2012%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -318,6 +351,50 @@
   },
   {
    "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Programming Patterns",
+   "start": "2027-02-25T13:15:00.000Z",
+   "einde": "2027-02-25T16:15:00.000Z",
+   "locatie": "GR 505",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rech00Ydni3UA1C1U&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Programming%20Patterns%20%C2%B7%2025%2F02%2F2027%2014%3A15%E2%80%9317%3A15"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Personen- en Familierecht",
+   "start": "2027-02-25T15:00:00.000Z",
+   "einde": "2027-02-25T16:30:00.000Z",
+   "locatie": "CZ-W.03.05",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recfIEhBj33OX3eft&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Personen-%20en%20Familierecht%20%C2%B7%2025%2F02%2F2027%2016%3A00%E2%80%9317%3A30"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Arbeidsrecht",
+   "start": "2027-02-26T12:00:00.000Z",
+   "einde": "2027-02-26T13:30:00.000Z",
+   "locatie": "GR218",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rectOK8Z3ERbOKUXd&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Arbeidsrecht%20%C2%B7%2026%2F02%2F2027%2013%3A00%E2%80%9314%3A30"
+  },
+  {
+   "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Programming Patterns",
+   "start": "2027-03-01T08:36:00.000Z",
+   "einde": "2027-03-01T08:36:00.000Z",
+   "locatie": "GR -107 (K)",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recTDpDRJfymp5mMc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Programming%20Patterns%20%C2%B7%2001%2F03%2F2027%2009%3A36%E2%80%9309%3A36"
+  },
+  {
+   "opl": [
     "supply-chain-management"
    ],
    "vak": "Inleiding tot het recht ",
@@ -326,6 +403,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recm2meEDy9J6A962&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Inleiding%20tot%20het%20recht%20%20%C2%B7%2001%2F03%2F2027%2014%3A45%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "applied-computer-science"
+   ],
+   "vak": "Programming Patterns",
+   "start": "2027-03-03T11:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "GR 308",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec7gEGuJV7pqQONl&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Programming%20Patterns%20%C2%B7%2003%2F03%2F2027%2012%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -461,6 +549,50 @@
   },
   {
    "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Strafrecht",
+   "start": "2027-03-16T13:15:00.000Z",
+   "einde": "2027-03-16T14:30:00.000Z",
+   "locatie": "GR514",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recqCsMeZAlSGAoWp&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Strafrecht%20%C2%B7%2016%2F03%2F2027%2014%3A15%E2%80%9315%3A30"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Personen- en Familierecht",
+   "start": "2027-03-16T15:00:00.000Z",
+   "einde": "2027-03-16T16:30:00.000Z",
+   "locatie": "GR302",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recAPEMSCr4CFEXsk&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Personen-%20en%20Familierecht%20%C2%B7%2016%2F03%2F2027%2016%3A00%E2%80%9317%3A30"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Verbintenissenrecht",
+   "start": "2027-03-16T15:15:00.000Z",
+   "einde": "2027-03-16T16:45:00.000Z",
+   "locatie": "GR514",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recHjzpbofhLJg2bC&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Verbintenissenrecht%20%C2%B7%2016%2F03%2F2027%2016%3A15%E2%80%9317%3A45"
+  },
+  {
+   "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Data Science Fundamentals",
+   "start": "2027-03-17T11:45:00.000Z",
+   "einde": "2027-03-17T13:45:00.000Z",
+   "locatie": "GR 402",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec3R1U0JlBUkyao2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Data%20Science%20Fundamentals%20%C2%B7%2017%2F03%2F2027%2012%3A45%E2%80%9314%3A45"
+  },
+  {
+   "opl": [
     "accountancyfiscaliteit"
    ],
    "vak": "Vennootschaps- en verenigingsrecht",
@@ -494,6 +626,17 @@
   },
   {
    "opl": [
+    "applied-computer-science"
+   ],
+   "vak": "Data Science Fundamentals",
+   "start": "2027-03-18T14:00:00.000Z",
+   "einde": "2027-03-18T17:00:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recBYt6KzErTyMu9r&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Data%20Science%20Fundamentals%20%C2%B7%2018%2F03%2F2027%2015%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "supply-chain-management"
    ],
    "vak": "Maritiem transport en havens",
@@ -513,6 +656,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reckNMxhvogYa5Fpf&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2019%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Bedrijfseconomie REP",
+   "start": "2027-03-19T15:30:00.000Z",
+   "einde": "2027-03-19T17:00:00.000Z",
+   "locatie": "GR204",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reccvLDyt91A2IWXK&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Bedrijfseconomie%20REP%20%C2%B7%2019%2F03%2F2027%2016%3A30%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -549,6 +703,17 @@
   },
   {
    "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Web Technology",
+   "start": "2027-04-21T12:15:00.000Z",
+   "einde": "2027-04-21T14:15:00.000Z",
+   "locatie": "GR 509",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recMyCfnX6gC8z72p&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Web%20Technology%20%C2%B7%2021%2F04%2F2027%2014%3A15%E2%80%9316%3A15"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Financieel management",
@@ -582,6 +747,39 @@
   },
   {
    "opl": [
+    "applied-computer-science"
+   ],
+   "vak": "Computer Architecture",
+   "start": "2027-04-26T12:30:00.000Z",
+   "einde": "2027-04-26T15:30:00.000Z",
+   "locatie": "GR 513",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recJrUShU624edGB2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Computer%20Architecture%20%C2%B7%2026%2F04%2F2027%2014%3A30%E2%80%9317%3A30"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Personen- en Familierecht",
+   "start": "2027-04-28T11:15:00.000Z",
+   "einde": "2027-04-28T12:45:00.000Z",
+   "locatie": "GR104",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recihrPbF8xPgLbSZ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Personen-%20en%20Familierecht%20%C2%B7%2028%2F04%2F2027%2013%3A15%E2%80%9314%3A45"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Verbintenissenrecht",
+   "start": "2027-04-28T11:23:00.000Z",
+   "einde": "2027-04-28T11:23:00.000Z",
+   "locatie": "GR406",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec7FX5c4n8k5FEl0&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Verbintenissenrecht%20%C2%B7%2028%2F04%2F2027%2013%3A23%E2%80%9313%3A23"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow marketing",
@@ -612,6 +810,28 @@
    "locatie": "GR 208",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recthwkWSty2FTFBv&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "toegepaste-informatica"
+   ],
+   "vak": "Computer Architecture",
+   "start": "2027-04-28T12:15:00.000Z",
+   "einde": "2027-04-28T15:15:00.000Z",
+   "locatie": "GR 409",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reco5PxhMES6bWSPn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Toegepaste%20Informatica%20%C2%B7%20Computer%20Architecture%20%C2%B7%2028%2F04%2F2027%2014%3A15%E2%80%9317%3A15"
+  },
+  {
+   "opl": [
+    "applied-computer-science"
+   ],
+   "vak": "Web Technology",
+   "start": "2027-04-28T12:30:00.000Z",
+   "einde": "2027-04-28T15:30:00.000Z",
+   "locatie": "GR 406",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rectOYyFN4iduP6yA&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Web%20Technology%20%C2%B7%2028%2F04%2F2027%2014%3A30%E2%80%9317%3A30"
   },
   {
    "opl": [
@@ -670,6 +890,17 @@
   },
   {
    "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Verbintenissenrecht",
+   "start": "2027-05-05T12:15:00.000Z",
+   "einde": "2027-05-05T13:45:00.000Z",
+   "locatie": "GR307",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recejR76s2dDl5BnR&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Verbintenissenrecht%20%C2%B7%2005%2F05%2F2027%2014%3A15%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow marketing ",
@@ -725,6 +956,17 @@
   },
   {
    "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Le français des affaires REP",
+   "start": "2027-05-14T08:15:00.000Z",
+   "einde": "2027-05-14T10:15:00.000Z",
+   "locatie": "GR505",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1h838BGIEadx8l&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Le%20fran%C3%A7ais%20des%20affaires%20REP%20%C2%B7%2014%2F05%2F2027%2010%3A15%E2%80%9312%3A15"
+  },
+  {
+   "opl": [
     "kmomanagement"
    ],
    "vak": "Duurzaam ondernemen",
@@ -766,6 +1008,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFlSFG1Pbroo1CE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Logistiek%20in%20crisiscontext%20%C2%B7%2020%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "rechtspraktijk"
+   ],
+   "vak": "Relatievermogensrecht",
+   "start": "2027-05-21T11:45:00.000Z",
+   "einde": "2027-05-21T13:45:00.000Z",
+   "locatie": "GR307",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEu6PmM7BM0dVi5&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Relatievermogensrecht%20%C2%B7%2021%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
   }
  ]
 }
