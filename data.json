@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T17:56:59.316Z",
+ "bijgewerkt": "2026-12-17T12:57:45.383Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -175,6 +175,17 @@
  "lessen": [
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Franse communicatie",
+   "start": "2027-02-17T12:45:00.000Z",
+   "einde": "2027-02-17T14:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recIetaclywq4J1xb&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Franse%20communicatie%20%C2%B7%2017%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "kmomanagement"
    ],
    "vak": "Inleiding tot het recht KMO",
@@ -263,6 +274,17 @@
   },
   {
    "opl": [
+    "cross-media-management"
+   ],
+   "vak": "Engelse communicatie",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T15:45:00.000Z",
+   "locatie": "GR 316",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZBU3kCSfyPlWG4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Cross%20Media%20Management%20%C2%B7%20Engelse%20communicatie%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9316%3A45"
+  },
+  {
+   "opl": [
     "kmomanagement"
    ],
    "vak": "Inleiding tot het recht KMO",
@@ -296,12 +318,23 @@
   },
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Franse communicatie",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recoVAfPHqEA2aggj&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Franse%20communicatie%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Internationaal Ondernemen",
    "start": "2027-02-24T12:45:00.000Z",
    "einde": "2027-02-24T14:45:00.000Z",
-   "locatie": "",
+   "locatie": "CZ-W.00.05",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recv9RCZWtmOgo31b&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
   },
@@ -337,6 +370,17 @@
    "locatie": "GR 403",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recORuV5baBzsr9QU&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Personenbelasting%20%C2%B7%2024%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "cross-media-management"
+   ],
+   "vak": "Onderzoeksvaardigheden",
+   "start": "2027-02-25T09:52:00.000Z",
+   "einde": "2027-02-25T09:53:00.000Z",
+   "locatie": "GR 218",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recAjNs449psvC4Za&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Cross%20Media%20Management%20%C2%B7%20Onderzoeksvaardigheden%20%C2%B7%2025%2F02%2F2027%2010%3A52%E2%80%9310%3A53"
   },
   {
    "opl": [
@@ -422,7 +466,7 @@
    "vak": "Internationaal Ondernemen",
    "start": "2027-03-03T12:45:00.000Z",
    "einde": "2027-03-03T14:45:00.000Z",
-   "locatie": "",
+   "locatie": "CZ-W.00.05",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec0QwvLNOyv4yrRg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
@@ -521,9 +565,20 @@
    "vak": "Internationaal Ondernemen",
    "start": "2027-03-10T12:45:00.000Z",
    "einde": "2027-03-10T14:45:00.000Z",
-   "locatie": "",
+   "locatie": "CZ-W.00.05",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reci4lvIIAUwJyAhV&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2010%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "event-project-management"
+   ],
+   "vak": "Franse communicatie",
+   "start": "2027-03-10T12:45:00.000Z",
+   "einde": "2027-03-10T14:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recnrez9ksOXdd1cW&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Franse%20communicatie%20%C2%B7%2010%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -535,6 +590,28 @@
    "locatie": "GR106",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recPnI91mp71R89fn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Copy%20%26%20content%20%C2%B7%2010%2F03%2F2027%2014%3A15%E2%80%9316%3A15"
+  },
+  {
+   "opl": [
+    "business-languages"
+   ],
+   "vak": "Spaanse communicatie",
+   "start": "2027-03-10T14:00:00.000Z",
+   "einde": "2027-03-10T15:30:00.000Z",
+   "locatie": "GR 214",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recbKfYvECkhLeclB&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Business%20%26%20Languages%20%C2%B7%20Spaanse%20communicatie%20%C2%B7%2010%2F03%2F2027%2015%3A00%E2%80%9316%3A30"
+  },
+  {
+   "opl": [
+    "business-languages"
+   ],
+   "vak": "Duitse communicatie",
+   "start": "2027-03-10T14:15:00.000Z",
+   "einde": "2027-03-10T16:15:00.000Z",
+   "locatie": "GR 212",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2in0CvM8oOFfeS&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Business%20%26%20Languages%20%C2%B7%20Duitse%20communicatie%20%C2%B7%2010%2F03%2F2027%2015%3A15%E2%80%9317%3A15"
   },
   {
    "opl": [
@@ -593,6 +670,17 @@
   },
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Franse communicatie",
+   "start": "2027-03-17T12:45:00.000Z",
+   "einde": "2027-03-17T14:45:00.000Z",
+   "locatie": "GR 208",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec4eHYnvs0eoJ2kG&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Franse%20communicatie%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "accountancyfiscaliteit"
    ],
    "vak": "Vennootschaps- en verenigingsrecht",
@@ -609,7 +697,7 @@
    "vak": "Internationaal Ondernemen",
    "start": "2027-03-17T12:45:00.000Z",
    "einde": "2027-03-17T14:45:00.000Z",
-   "locatie": "",
+   "locatie": "CZ-W.00.05",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZah7BQpT5ZfySw&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
@@ -623,6 +711,17 @@
    "locatie": "GR106",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2x11e4mojMwlhg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Marketing%20%C2%B7%20Copy%20%26%20content%20%C2%B7%2017%2F03%2F2027%2014%3A15%E2%80%9316%3A15"
+  },
+  {
+   "opl": [
+    "event-project-management"
+   ],
+   "vak": "Micro",
+   "start": "2027-03-17T14:00:00.000Z",
+   "einde": "2027-03-17T17:00:00.000Z",
+   "locatie": "GR 409",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recbUh1F1Cr0mNfhk&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Micro%20%C2%B7%2017%2F03%2F2027%2015%3A00%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -686,9 +785,20 @@
    "vak": "Internationaal Ondernemen",
    "start": "2027-03-24T12:45:00.000Z",
    "einde": "2027-03-24T14:45:00.000Z",
-   "locatie": "",
+   "locatie": "CZ-W.00.05",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recW1VSNCg3SzFoYc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Internationaal%20Ondernemen%20%C2%B7%2024%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "business-languages"
+   ],
+   "vak": "Spaanse communicatie",
+   "start": "2027-03-24T14:00:00.000Z",
+   "einde": "2027-03-24T15:30:00.000Z",
+   "locatie": "GR 214",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recSYugHYB7A94obk&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Business%20%26%20Languages%20%C2%B7%20Spaanse%20communicatie%20%C2%B7%2024%2F03%2F2027%2015%3A00%E2%80%9316%3A30"
   },
   {
    "opl": [
@@ -719,7 +829,7 @@
    "vak": "Financieel management",
    "start": "2027-04-21T13:15:00.000Z",
    "einde": "2027-04-21T15:15:00.000Z",
-   "locatie": "",
+   "locatie": "GR-308",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1X9yJp2hDZ9rBn&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Financieel%20management%20%C2%B7%2021%2F04%2F2027%2015%3A15%E2%80%9317%3A15"
   },
@@ -802,6 +912,28 @@
   },
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Agency projectcommunicatie",
+   "start": "2027-04-28T11:45:00.000Z",
+   "einde": "2027-04-28T13:45:00.000Z",
+   "locatie": "GR 200",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2L4m8J3cHXnhKc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Agency%20projectcommunicatie%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "business-languages"
+   ],
+   "vak": "Duitse communicatie",
+   "start": "2027-04-28T11:45:00.000Z",
+   "einde": "2027-04-28T13:45:00.000Z",
+   "locatie": "GR 510",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec6XiSfAlzezctFw&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Business%20%26%20Languages%20%C2%B7%20Duitse%20communicatie%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "accountancyfiscaliteit"
    ],
    "vak": "Vennootschaps- en verenigingsrecht",
@@ -868,6 +1000,17 @@
   },
   {
    "opl": [
+    "business-languages"
+   ],
+   "vak": "Spraakmakers",
+   "start": "2027-05-03T14:00:00.000Z",
+   "einde": "2027-05-03T16:00:00.000Z",
+   "locatie": "GR 206",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recc1Sud8uxHHkP6r&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Business%20%26%20Languages%20%C2%B7%20Spraakmakers%20%C2%B7%2003%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow Marketing ",
@@ -901,6 +1044,17 @@
   },
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Agency projectcommunicatie",
+   "start": "2027-05-05T14:00:00.000Z",
+   "einde": "2027-05-05T16:00:00.000Z",
+   "locatie": "GR 105",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recWkfYEtEXoLmPtX&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Agency%20projectcommunicatie%20%C2%B7%2005%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow marketing ",
@@ -912,12 +1066,23 @@
   },
   {
    "opl": [
+    "event-project-management"
+   ],
+   "vak": "Macro",
+   "start": "2027-05-12T11:45:00.000Z",
+   "einde": "2027-05-12T14:45:00.000Z",
+   "locatie": "GR 303",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reca3VjZdQ1PJcP9F&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Macro%20%C2%B7%2012%2F05%2F2027%2013%3A45%E2%80%9316%3A45"
+  },
+  {
+   "opl": [
     "internationaal-ondernemen"
    ],
    "vak": "Financieel management",
    "start": "2027-05-12T13:15:00.000Z",
    "einde": "2027-05-12T13:15:00.000Z",
-   "locatie": "",
+   "locatie": "GR-308",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recx6r9E78gvNbYSN&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Internationaal%20Ondernemen%20%C2%B7%20Financieel%20management%20%C2%B7%2012%2F05%2F2027%2015%3A15%E2%80%9315%3A15"
   },
@@ -953,17 +1118,6 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recECUdZhxinbB5I3&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Supply%20Chain%20Management%20%C2%B7%20Transportgeografie%20en%20strategische%20locaties%20%C2%B7%2013%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
-  },
-  {
-   "opl": [
-    "rechtspraktijk"
-   ],
-   "vak": "Le français des affaires REP",
-   "start": "2027-05-14T08:15:00.000Z",
-   "einde": "2027-05-14T10:15:00.000Z",
-   "locatie": "GR505",
-   "campus": "",
-   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1h838BGIEadx8l&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Le%20fran%C3%A7ais%20des%20affaires%20REP%20%C2%B7%2014%2F05%2F2027%2010%3A15%E2%80%9312%3A15"
   },
   {
    "opl": [
