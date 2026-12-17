@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T12:57:45.383Z",
+ "bijgewerkt": "2026-12-17T18:25:09.483Z",
  "opleidingen": [
   {
    "id": "accountancyfiscaliteit",
@@ -175,6 +175,61 @@
  "lessen": [
   {
    "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw en het juridisch kader",
+   "start": "2027-02-03T12:45:00.000Z",
+   "einde": "2027-02-03T14:45:00.000Z",
+   "locatie": "CZ-X.01.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFyjHfiNoKUAR04&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20en%20het%20juridisch%20kader%20%C2%B7%2003%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw en het juridisch kader",
+   "start": "2027-02-03T15:00:00.000Z",
+   "einde": "2027-02-03T17:00:00.000Z",
+   "locatie": "CZ-X.01.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recNHB7CU5SmavMcy&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20en%20het%20juridisch%20kader%20%C2%B7%2003%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "Van kinderwens tot zwangerschap",
+   "start": "2027-02-04T15:00:00.000Z",
+   "einde": "2027-02-04T17:00:00.000Z",
+   "locatie": "CZ-W.00.05",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZxZtmRdcZ1m4C2&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20Van%20kinderwens%20tot%20zwangerschap%20%C2%B7%2004%2F02%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "Van kinderwens tot zwangerschap",
+   "start": "2027-02-17T12:45:00.000Z",
+   "einde": "2027-02-17T14:45:00.000Z",
+   "locatie": "CZ-W.00.05",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec5AXZS0abTdVxyZ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20Van%20kinderwens%20tot%20zwangerschap%20%C2%B7%2017%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "pedagogie-van-het-jonge-kind"
+   ],
+   "vak": "Netwerker-beleidsmaker",
+   "start": "2027-02-17T12:45:00.000Z",
+   "einde": "2027-02-17T14:45:00.000Z",
+   "locatie": "CZ-X.05.05",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recIA44IbtPj01a1T&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Pedagogie%20van%20het%20Jonge%20Kind%20%C2%B7%20Netwerker-beleidsmaker%20%C2%B7%2017%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "event-project-management"
    ],
    "vak": "Franse communicatie",
@@ -271,6 +326,39 @@
    "locatie": "GR -100 (K)",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recoj9huUfIxUyid9&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Applied%20Computer%20Science%20%C2%B7%20Programming%20Patterns%20%C2%B7%2024%2F02%2F2027%2012%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "pedagogie-van-het-jonge-kind"
+   ],
+   "vak": "Netwerker-beleidsmaker",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "CZ-Y.02.25",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec1uSAJUq8YR7T4k&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Pedagogie%20van%20het%20Jonge%20Kind%20%C2%B7%20Netwerker-beleidsmaker%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Personal Development",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T14:45:00.000Z",
+   "locatie": "CZ-X.05.02",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec5iJh0Ka4Gn8vhe&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Personal%20Development%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Business Economics",
+   "start": "2027-02-24T12:45:00.000Z",
+   "einde": "2027-02-24T15:45:00.000Z",
+   "locatie": "CZ-Y.03.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEpUejjv3aMUo6g&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Business%20Economics%20%C2%B7%2024%2F02%2F2027%2013%3A45%E2%80%9316%3A45"
   },
   {
    "opl": [
@@ -450,6 +538,17 @@
   },
   {
    "opl": [
+    "pedagogie-van-het-jonge-kind"
+   ],
+   "vak": "Netwerker-beleidsmaker ",
+   "start": "2027-03-02T14:57:00.000Z",
+   "einde": "2027-03-02T17:00:00.000Z",
+   "locatie": "CZ-X.04.29",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reci16pmaognEyy6c&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Pedagogie%20van%20het%20Jonge%20Kind%20%C2%B7%20Netwerker-beleidsmaker%20%20%C2%B7%2002%2F03%2F2027%2015%3A57%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "applied-computer-science"
    ],
    "vak": "Programming Patterns",
@@ -480,6 +579,39 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recA7ntXK5IBWYN7b&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bedrijfseconomie%20%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Business Economics\n",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T15:45:00.000Z",
+   "locatie": "CZ-Y.03.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recQIjy0aKm2ig6PE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Business%20Economics%0A%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9316%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Transculturele modellen",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "CZ-aula Parein",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reciYveT2LBreDshr&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Transculturele%20modellen%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Sociale Psychologie",
+   "start": "2027-03-03T12:45:00.000Z",
+   "einde": "2027-03-03T14:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recnsJfvbybIdfsgi&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Sociale%20Psychologie%20%C2%B7%2003%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -549,6 +681,39 @@
   },
   {
    "opl": [
+    "sociaal-werk"
+   ],
+   "vak": "Recht voor Sociaal Werk",
+   "start": "2027-03-08T15:00:00.000Z",
+   "einde": "2027-03-08T17:00:00.000Z",
+   "locatie": "CZ-Y.01.19",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recaB2wt4uRqtPDOE&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20Recht%20voor%20Sociaal%20Werk%20%C2%B7%2008%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "pedagogie-van-het-jonge-kind"
+   ],
+   "vak": "Netwerker-beleidsmaker",
+   "start": "2027-03-08T15:00:00.000Z",
+   "einde": "2027-03-08T17:00:00.000Z",
+   "locatie": "CZ-Z.03.14",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reccyDUocytbwqHOB&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Pedagogie%20van%20het%20Jonge%20Kind%20%C2%B7%20Netwerker-beleidsmaker%20%C2%B7%2008%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "sociaal-werk"
+   ],
+   "vak": "De Mens: Psychologie voor Sociaal Werk",
+   "start": "2027-03-09T15:00:00.000Z",
+   "einde": "2027-03-09T17:00:00.000Z",
+   "locatie": "CZ-Y.01.19",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recoFpuJPWOC6nsgq&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20De%20Mens%3A%20Psychologie%20voor%20Sociaal%20Werk%20%C2%B7%2009%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "kmomanagement"
    ],
    "vak": "Strategisch management KMO",
@@ -557,6 +722,17 @@
    "locatie": "GR-403",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEZ1LPMavsc1uJL&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Strategisch%20management%20KMO%20%C2%B7%2010%2F03%2F2027%2010%3A45%E2%80%9312%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Transculturele modellen",
+   "start": "2027-03-10T12:45:00.000Z",
+   "einde": "2027-03-10T14:45:00.000Z",
+   "locatie": "CZ-aula Parein",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec7EE1ScbTQFr14F&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Transculturele%20modellen%20%C2%B7%2010%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -626,6 +802,17 @@
   },
   {
    "opl": [
+    "sociaal-werk"
+   ],
+   "vak": "Recht voor Sociaal Werk",
+   "start": "2027-03-15T15:00:00.000Z",
+   "einde": "2027-03-15T17:00:00.000Z",
+   "locatie": "CZ-Y.01.19",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recy3s8dn6XlDdmc6&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Sociaal%20Werk%20%C2%B7%20Recht%20voor%20Sociaal%20Werk%20%C2%B7%2015%2F03%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
     "rechtspraktijk"
    ],
    "vak": "Strafrecht",
@@ -689,6 +876,17 @@
    "locatie": "GR 113",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recCL0pjo6e9nF1CX&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Accountancy-Fiscaliteit%20%C2%B7%20Vennootschaps-%20en%20verenigingsrecht%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Sociale Psychologie",
+   "start": "2027-03-17T12:45:00.000Z",
+   "einde": "2027-03-17T14:45:00.000Z",
+   "locatie": "CZ-aula Parein",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recCL9zTJ9NUjTHu4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Sociale%20Psychologie%20%C2%B7%2017%2F03%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -813,6 +1011,17 @@
   },
   {
    "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-04-21T11:45:00.000Z",
+   "einde": "2027-04-21T13:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recH0ohDW5oKrL90S&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2021%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "toegepaste-informatica"
    ],
    "vak": "Web Technology",
@@ -934,6 +1143,28 @@
   },
   {
    "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw in het gezin",
+   "start": "2027-04-28T11:45:00.000Z",
+   "einde": "2027-04-28T13:45:00.000Z",
+   "locatie": "CZ-X.00.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recOQglpFBiNaEZKc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20in%20het%20gezin%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-04-28T11:45:00.000Z",
+   "einde": "2027-04-28T13:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recZllvpalSayC0SB&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2028%2F04%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "accountancyfiscaliteit"
    ],
    "vak": "Vennootschaps- en verenigingsrecht",
@@ -1011,6 +1242,28 @@
   },
   {
    "opl": [
+    "international-business-management"
+   ],
+   "vak": "Business Economics",
+   "start": "2027-05-05T10:45:00.000Z",
+   "einde": "2027-05-05T13:45:00.000Z",
+   "locatie": "CZ-Y.03.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reczMtWKgL5QvdaQc&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Business%20Economics%20%C2%B7%2005%2F05%2F2027%2012%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Foundations of International Business",
+   "start": "2027-05-05T11:00:00.000Z",
+   "einde": "2027-05-05T14:00:00.000Z",
+   "locatie": "CZ-Y.03.20",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recYvvH5xVRlM2Tpg&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Foundations%20of%20International%20Business%20%C2%B7%2005%2F05%2F2027%2013%3A00%E2%80%9316%3A00"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow Marketing ",
@@ -1030,6 +1283,17 @@
    "locatie": "",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reclCnAqwTR3z5mbN&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Financi%C3%ABn%20en%20Verzekeringen%20%C2%B7%20Bank%20en%20Beurs%20%20%C2%B7%2005%2F05%2F2027%2013%3A30%E2%80%9315%3A00"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-05-05T11:45:00.000Z",
+   "einde": "2027-05-05T13:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recAgRmaP3bIIqYS4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2005%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -1055,6 +1319,50 @@
   },
   {
    "opl": [
+    "international-business-management"
+   ],
+   "vak": "Regenerative Business\n",
+   "start": "2027-05-05T14:00:00.000Z",
+   "einde": "2027-05-05T16:00:00.000Z",
+   "locatie": "CZ-X.05.02",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recpp5o2wSjubxdFF&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Regenerative%20Business%0A%20%C2%B7%2005%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw en het menselijk denken",
+   "start": "2027-05-10T14:00:00.000Z",
+   "einde": "2027-05-10T16:00:00.000Z",
+   "locatie": "CZ-X.00.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recTDuCnhMpXpYd36&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20en%20het%20menselijk%20denken%20%C2%B7%2010%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Business Economics",
+   "start": "2027-05-12T10:45:00.000Z",
+   "einde": "2027-05-12T13:45:00.000Z",
+   "locatie": "CZ-Y.03.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec3DancfFf6ska9j&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Business%20Economics%20%C2%B7%2012%2F05%2F2027%2012%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Foundations of International Business",
+   "start": "2027-05-12T11:00:00.000Z",
+   "einde": "2027-05-12T14:00:00.000Z",
+   "locatie": "CZ-Y.03.20",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec16sgv7aOLaHhDZ&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Foundations%20of%20International%20Business%20%C2%B7%2012%2F05%2F2027%2013%3A00%E2%80%9316%3A00"
+  },
+  {
+   "opl": [
     "marketing"
    ],
    "vak": "Flow marketing ",
@@ -1066,6 +1374,17 @@
   },
   {
    "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw als coach",
+   "start": "2027-05-12T11:45:00.000Z",
+   "einde": "2027-05-12T13:45:00.000Z",
+   "locatie": "CZ-X.00.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recFoqNOgAgKIqCOu&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20als%20coach%20%C2%B7%2012%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
     "event-project-management"
    ],
    "vak": "Macro",
@@ -1074,6 +1393,17 @@
    "locatie": "GR 303",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=reca3VjZdQ1PJcP9F&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Event%20%26%20Project%20Management%20%C2%B7%20Macro%20%C2%B7%2012%2F05%2F2027%2013%3A45%E2%80%9316%3A45"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-05-12T11:45:00.000Z",
+   "einde": "2027-05-12T13:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recjDmiLYgckFWst5&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2012%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
   },
   {
    "opl": [
@@ -1096,6 +1426,17 @@
    "locatie": "GR-312",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recRwHjTyh0DD2b1t&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Duurzaam%20Ondernemen%20%C2%B7%2012%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "international-business-management"
+   ],
+   "vak": "Regenerative Business\n",
+   "start": "2027-05-12T14:00:00.000Z",
+   "einde": "2027-05-12T16:00:00.000Z",
+   "locatie": "CZ-Z.03.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recadGlx1Hyj2iRhN&hide_Les=true&prefill_Lesmoment%20%2B%20opl=International%20Business%20Management%20%C2%B7%20Regenerative%20Business%0A%20%C2%B7%2012%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -1129,6 +1470,17 @@
    "locatie": "GR-514",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec208jUrkHmh3RpM&hide_Les=true&prefill_Lesmoment%20%2B%20opl=KMO-Management%20%C2%B7%20Duurzaam%20ondernemen%20%C2%B7%2018%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw in het gezin",
+   "start": "2027-05-18T14:00:00.000Z",
+   "einde": "2027-05-18T16:00:00.000Z",
+   "locatie": "CZ-X.01.01",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recP1D0qffO1LhhlF&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20in%20het%20gezin%20%C2%B7%2018%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
   },
   {
    "opl": [
@@ -1173,6 +1525,39 @@
    "locatie": "GR307",
    "campus": "",
    "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recEu6PmM7BM0dVi5&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Rechtspraktijk%20%C2%B7%20Relatievermogensrecht%20%C2%B7%2021%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw en het menselijk denken",
+   "start": "2027-05-25T14:00:00.000Z",
+   "einde": "2027-05-25T16:00:00.000Z",
+   "locatie": "CZ-W.02.08",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=recM7Kvf9uZNCePK4&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20en%20het%20menselijk%20denken%20%C2%B7%2025%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
+  },
+  {
+   "opl": [
+    "orthopedagogie"
+   ],
+   "vak": "Cultuur en levensbeschouwing",
+   "start": "2027-05-26T11:45:00.000Z",
+   "einde": "2027-05-26T13:45:00.000Z",
+   "locatie": "CZ-Y.01.13",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2YON3effuxmcgb&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Orthopedagogie%20%C2%B7%20Cultuur%20en%20levensbeschouwing%20%C2%B7%2026%2F05%2F2027%2013%3A45%E2%80%9315%3A45"
+  },
+  {
+   "opl": [
+    "vroedkunde"
+   ],
+   "vak": "De vroedvrouw en het menselijk denken",
+   "start": "2027-05-26T14:00:00.000Z",
+   "einde": "2027-05-26T16:00:00.000Z",
+   "locatie": "CZ-Y.02.24",
+   "campus": "",
+   "url": "https://airtable.com/appkHYyDh9Vf5EatW/shrzPcMzzJ95Oox1A?prefill_Les=rec2aprud07ZDEuue&hide_Les=true&prefill_Lesmoment%20%2B%20opl=Vroedkunde%20%C2%B7%20De%20vroedvrouw%20en%20het%20menselijk%20denken%20%C2%B7%2026%2F05%2F2027%2016%3A00%E2%80%9318%3A00"
   }
  ]
 }
